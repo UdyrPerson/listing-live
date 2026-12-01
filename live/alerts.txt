@@ -1,9 +1,0 @@
-ANNONCE bithumb BTW -> signal  | entree prevue 2026-12-02 21:30 UTC sur aster:BTWUSDT
-ANNONCE upbit HAEDAL -> ineligible pas de perp sur Hyperliquid ni sur Aster
-ENTREE MANQUEE aster:ACUUSDT
-ENTREE MANQUEE aster:ONUSDT
-ENTREE MANQUEE aster:RPLUSDT
-ENTREE MANQUEE aster:SQDUSDT
-ANNONCE ASTER : Updates to Maximum Leverage and Position Notional Limits for Aster Perpetual Contracts (2026-11-25 to 2026-11-26 UTC)
-ANNONCE ASTER : SKHYNIXUSDT and SKHYNIXUSD1 Dividend Funding Settlement: November 26, 2026, 23:00 UTC
-ANNONCE ASTER : SKHYUSDT Dividend Funding Settlement: November 30, 2026, 01:00 UTC
