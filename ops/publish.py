@@ -11,6 +11,10 @@ BASE = {"hl": 150.0, "aster": 152.53}      # apports nets de depart : Hyperliqui
 # un depot (+), un retrait (-) ou un transfert entre comptes s'ajoute ici, jamais a BASE (qui fausserait tout l'historique) :
 # (ts du premier releve de equity*.csv qui l'inclut, montant recu)
 DEPOSITS = {"hl": [], "aster": [(1793957823, 124.95)]}   # 2026-11-06 : 125 $ de marge ajoutes sur Aster ; 124,95 $ = saut du releve de 09:37 UTC, sans position ouverte
+# fin des comptes du pilote : releves ignores a partir de ce ts. L'utilisateur a depose, trade a la main et retire sur Aster des le releve du
+# 2026-11-20 19:52 UTC (aucune position du pilote depuis la sortie de DNA le 19/11), et vide Hyperliquid avant le releve du 2026-12-01 09:22
+# UTC ; le pilote est en fictif seul depuis (live/STOP). Reprise en reel : nouvelle BASE datee, jamais ces releves.
+UNTIL = {"hl": 1796116923, "aster": 1795204322}
 
 
 def base(ex, t):
@@ -188,6 +192,7 @@ def main():
     with open(ll.LIVE / "journal.csv", encoding="utf-8", newline="") as f:
         journal = list(csv.DictReader(f))
     eq = {"hl": [x for x in equity("equity.csv") if x[0] >= HL_FROM], "aster": equity("equity_aster.csv")}
+    eq = {ex: [x for x in rows if x[0] < UNTIL[ex]] for ex, rows in eq.items()}
     px = {}
     try:
         px["hl"] = {c: float(v) for c, v in ll.info({"type": "allMids"}).items()}
