@@ -55,3 +55,5 @@ ts,venue,market,ticker,n_tickers,head,source
 1795491935,bithumb,spot_krw,ON,3,"오로치네트워크(ON), 생텀(SANC), 서브스퀴드(SQD) 원화 마켓 추가",bithumb_api
 1795491935,bithumb,spot_krw,SANC,3,"오로치네트워크(ON), 생텀(SANC), 서브스퀴드(SQD) 원화 마켓 추가",bithumb_api
 1795491935,bithumb,spot_krw,SQD,3,"오로치네트워크(ON), 생텀(SANC), 서브스퀴드(SQD) 원화 마켓 추가",bithumb_api
+1796116923,bithumb,spot_krw,BTW,1,nouveau marche BTW/KRW detecte sur bithumb,bithumb_markets
+1796116923,upbit,spot_krw,HAEDAL,1,nouveau marche HAEDAL/KRW detecte sur upbit,upbit_markets
