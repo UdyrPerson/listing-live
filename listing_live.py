@@ -1088,7 +1088,9 @@ def main():
 
 
 def _selftest():
-    global book_snapshot, candles, funding_sum, SAVE, binance_perp, venue_open, early_requests, top_caps
+    global book_snapshot, candles, funding_sum, SAVE, binance_perp, venue_open, early_requests, top_caps, LIVE
+    import tempfile
+    LIVE = pathlib.Path(tempfile.mkdtemp())                         # jamais le vrai live/ : un live/STOP reel (arret dur du 2026-11-24) faisait echouer le test, donc annulait chaque passage
     assert schedule(1000000000) == (1000000000 + DELAY_S + 200 + 300, 1000000000 + DELAY_S + 500 + HOLD_S)         # 1e9 + 36 h n'est pas sur une bougie : arrondi au-dessus
     j0 = {c: "" for c in J_COLS} | {"id": "x", "ticker": "Z", "exch": "hl", "coin": "Z", "status": "signal", "entry_ts": 1000, "exit_ts": 1000 + HOLD_S, "t_ann": 0}
     assert j0["exit_ts"] - j0["entry_ts"] == HOLD_S
