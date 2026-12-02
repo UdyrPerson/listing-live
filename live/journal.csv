@@ -81,3 +81,5 @@ upbit-SUSHI-1796186161-aster,1796186161,upbit,SUSHI,aster,SUSHIUSDT,signal,,1796
 upbit-SXT-1796186161,1796186161,upbit,SXT,aster,SXTUSDT,signal,,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05045,,,,
 upbit-TRB-1796186161,1796186161,upbit,TRB,hl,TRB,signal,,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.03205,,,,
 upbit-TRB-1796186161-aster,1796186161,upbit,TRB,aster,TRBUSDT,signal,,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.03393,upbit-TRB-1796186161,,,
+binance-MON-1796194375,1796194375,binance,MON,hl,MON,signal,,1796324400,1796756400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.09214,,,,
+binance-MON-1796194375-aster,1796194375,binance,MON,aster,MONUSDT,signal,,1796324400,1796756400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.06378,binance-MON-1796194375,,,
