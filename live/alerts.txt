@@ -1,0 +1,1 @@
+SIGNAL ECARTE A L'ENTREE aster:BTWUSDT : non-evenement : marche deja cote plus de 24 h avant l'annonce

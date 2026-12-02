@@ -71,7 +71,7 @@ upbit-RPL-1795488207,1795488207,upbit,RPL,aster,RPLUSDT,entree manquee,passage e
 bithumb-ON-1795491935,1795491935,bithumb,ON,aster,ONUSDT,ineligible,deja un signal ou une position sur ce coin,1795622100,1796054100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-SANC-1795491935,1795491935,bithumb,SANC,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1795622100,1796054100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-SQD-1795491935,1795491935,bithumb,SQD,aster,SQDUSDT,entree manquee,passage en retard de plus de 6 h,1795622100,1796054100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.0354,,,,
-bithumb-BTW-1796116923,1796116923,bithumb,BTW,aster,BTWUSDT,signal,,1796247000,1796679000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.20807,,,,
+bithumb-BTW-1796116923,1796116923,bithumb,BTW,aster,BTWUSDT,ineligible,non-evenement : marche deja cote plus de 24 h avant l'annonce,1796247000,1796679000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.20807,,,,
 upbit-HAEDAL-1796116923,1796116923,upbit,HAEDAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796247000,1796679000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-HAEDAL-1795748454,1795748454,upbit,HAEDAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1795878600,1796310600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-BLESS-1796181784,1796181784,bithumb,BLESS,aster,BLESSUSDT,signal,,1796311800,1796743800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.15096,,,,
