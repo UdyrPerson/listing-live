@@ -1,4 +1,0 @@
-ANNONCE upbit RITUAL -> ineligible pas de perp sur Hyperliquid ni sur Aster
-ANNONCE upbit SUSHI -> signal  | entree prevue 2026-12-03 16:45 UTC sur hl:SUSHI et aster:SUSHIUSDT
-ANNONCE upbit SXT -> signal  | entree prevue 2026-12-03 16:45 UTC sur aster:SXTUSDT
-ANNONCE upbit TRB -> signal  | entree prevue 2026-12-03 16:45 UTC sur hl:TRB et aster:TRBUSDT
