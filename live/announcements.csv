@@ -58,3 +58,7 @@ ts,venue,market,ticker,n_tickers,head,source
 1795748454,upbit,spot_krw,HAEDAL,1,해달프로토콜(HAEDAL) KRW 마켓 디지털 자산 추가,upbit_api
 1796116923,bithumb,spot_krw,BTW,1,nouveau marche BTW/KRW detecte sur bithumb,bithumb_markets
 1796181784,bithumb,spot_krw,BLESS,1,블레스(BLESS) 원화 마켓 추가,bithumb_api
+1796186161,upbit,spot_krw,RITUAL,4,Upbit将在韩元、BTC、USDT市场上线RITUAL、SXT、TRB、SUSHI代币,theblockbeats
+1796186161,upbit,spot_krw,SUSHI,4,Upbit将在韩元、BTC、USDT市场上线RITUAL、SXT、TRB、SUSHI代币,theblockbeats
+1796186161,upbit,spot_krw,SXT,4,Upbit将在韩元、BTC、USDT市场上线RITUAL、SXT、TRB、SUSHI代币,theblockbeats
+1796186161,upbit,spot_krw,TRB,4,Upbit将在韩元、BTC、USDT市场上线RITUAL、SXT、TRB、SUSHI代币,theblockbeats
