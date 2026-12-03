@@ -74,7 +74,7 @@ bithumb-SQD-1795491935,1795491935,bithumb,SQD,aster,SQDUSDT,entree manquee,passa
 bithumb-BTW-1796116923,1796116923,bithumb,BTW,aster,BTWUSDT,ineligible,non-evenement : marche deja cote plus de 24 h avant l'annonce,1796247000,1796679000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.20807,,,,
 upbit-HAEDAL-1796116923,1796116923,upbit,HAEDAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796247000,1796679000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-HAEDAL-1795748454,1795748454,upbit,HAEDAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1795878600,1796310600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
-bithumb-BLESS-1796181784,1796181784,bithumb,BLESS,aster,BLESSUSDT,signal,,1796311800,1796743800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.15096,,,,
+bithumb-BLESS-1796181784,1796181784,bithumb,BLESS,aster,BLESSUSDT,ouvert,,1796311800,1796744223,1796312223,0.011904,0.011922,15.11,0.01189630054813705,14.02,16.67,,,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[522.005, 1597.45, 67.3775, 0.056239]",,,,,,,,,,,,,,,,,"cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre",,spot_krw,0.15096,,,1796202000,
 upbit-RITUAL-1796186161,1796186161,upbit,RITUAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-SUSHI-1796186161,1796186161,upbit,SUSHI,hl,SUSHI,signal,,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.03412,,,,
 upbit-SUSHI-1796186161-aster,1796186161,upbit,SUSHI,aster,SUSHIUSDT,signal,,1796316300,1796748300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.00626,upbit-SUSHI-1796186161,,,
