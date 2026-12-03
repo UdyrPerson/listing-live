@@ -65,3 +65,4 @@ ts,venue,market,ticker,n_tickers,head,source
 1796194375,binance,spot,MON,1,Binance Will List Monad (MON) with Seed Tag Applied,binance_cms
 1796202898,bithumb,spot_krw,RITUAL,1,리추얼(RITUAL) 원화 마켓 추가,bithumb_api
 1796206327,upbit,spot_krw,MEME2,1,"밈코인(MEME2) 신규 거래지원 안내 (KRW, USDT 마켓)",upbit_api
+1796266861,bithumb,spot_krw,FIGHT,1,Bithumb将上线FIGHT韩元交易对,theblockbeats
