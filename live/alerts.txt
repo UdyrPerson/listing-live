@@ -1,5 +1,0 @@
-SIGNAL ECARTE A L'ENTREE hl:SUSHI : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE aster:SUSHIUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE aster:SXTUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE hl:TRB : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE aster:TRBUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
