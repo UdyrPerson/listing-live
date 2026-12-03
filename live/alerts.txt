@@ -1,2 +1,0 @@
-ENTREE FICTIVE short aster:BLESSUSDT a 0.01189630054813705 (spread 15.1 pb, glissement 1 k$ 14.02 pb, 5 k$ 16.67 pb)
-ENTREE ASTER ECARTEE BLESSUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
