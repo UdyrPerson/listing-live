@@ -1,1 +1,1 @@
-ANNONCE bithumb FIGHT -> signal  | entree prevue 2026-12-04 15:10 UTC sur aster:FIGHTUSDT
+ANNONCE bithumb FIGHT -> ineligible deja un signal ou une position sur ce coin
