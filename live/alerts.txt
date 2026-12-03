@@ -1,3 +1,0 @@
-ENTREE FICTIVE short hl:MON a 0.008394817007772433 (spread 3.6 pb, glissement 1 k$ 3.19 pb, 5 k$ 7.82 pb)
-ENTREE FICTIVE short aster:MONUSDT (jumelle) a 0.00838 (spread 23.8 pb, glissement 1 k$ 11.92 pb, 5 k$ 17.82 pb)
-REPARTITION IMPOSSIBLE MON (ZeroDivisionError) : pas d'ordre reel pour ce signal
