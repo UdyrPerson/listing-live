@@ -86,7 +86,7 @@ binance-MON-1796194375-aster,1796194375,binance,MON,aster,MONUSDT,ouvert,,179632
 bithumb-RITUAL-1796202898,1796202898,bithumb,RITUAL,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796332800,1796764800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-MEME2-1796206342,1796206342,upbit,MEME2,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796336400,1796768400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-MEME2-1796206327,1796206327,upbit,MEME2,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796336400,1796768400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
-bithumb-FIGHT-1796266861,1796266861,bithumb,FIGHT,aster,FIGHTUSDT,signal,,1796397000,1796829000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.50277,,,,
+bithumb-FIGHT-1796266861,1796266861,bithumb,FIGHT,aster,FIGHTUSDT,ouvert,,1796397000,1796829723,1796397723,0.021598,0.021635,17.12,0.021598,8.56,16.21,,,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[499.735, 1559.85, 64.5565, 0.055026]",,,,,,,,,,,,,,,,,"cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre",,spot_krw,0.50277,,,1796274000,
 bithumb-FIGHT-1796266802,1796266802,bithumb,FIGHT,aster,FIGHTUSDT,ineligible,deja un signal ou une position sur ce coin,1796397000,1796829000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-OUSD-1796358281,1796358281,upbit,OUSD,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796488200,1796920200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-STABLE-1796358281,1796358281,upbit,STABLE,hl,STABLE,signal,,1796488200,1796920200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.11443,,,,
