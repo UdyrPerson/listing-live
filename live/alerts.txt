@@ -1,2 +1,0 @@
-ENTREE FICTIVE short aster:FIGHTUSDT a 0.021598 (spread 17.1 pb, glissement 1 k$ 8.56 pb, 5 k$ 16.21 pb)
-ENTREE ASTER ECARTEE FIGHTUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
