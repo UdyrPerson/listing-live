@@ -1,0 +1,2 @@
+ANNONCE upbit OUSD -> ineligible pas de perp sur Hyperliquid ni sur Aster
+ANNONCE upbit STABLE -> signal  | entree prevue 2026-12-05 16:30 UTC sur hl:STABLE et aster:STABLEUSDT
