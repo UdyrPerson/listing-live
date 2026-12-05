@@ -1,0 +1,3 @@
+ENTREE FICTIVE short hl:STABLE a 0.01659982802678193 (spread 4.2 pb, glissement 1 k$ 16.04 pb, 5 k$ 27.1 pb)
+ENTREE FICTIVE short aster:STABLEUSDT (jumelle) a 0.016596901157470288 (spread 24.1 pb, glissement 1 k$ 13.9 pb, 5 k$ 31.69 pb)
+REPARTITION IMPOSSIBLE STABLE (ZeroDivisionError) : pas d'ordre reel pour ce signal
