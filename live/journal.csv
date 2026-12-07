@@ -91,3 +91,5 @@ bithumb-FIGHT-1796266802,1796266802,bithumb,FIGHT,aster,FIGHTUSDT,ineligible,dej
 upbit-OUSD-1796358281,1796358281,upbit,OUSD,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796488200,1796920200,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-STABLE-1796358281,1796358281,upbit,STABLE,hl,STABLE,ouvert,,1796488200,1796920623,1796488623,0.016623,0.01663,4.21,0.01659982802678193,16.04,27.1,-0.0000809871,1.56,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[413.005, 1279.55, 54.2745, 0.041933]",,,,,,,,,,,,,,,,,,,spot_krw,0.11443,,,1796364000,
 upbit-STABLE-1796358281-aster,1796358281,upbit,STABLE,aster,STABLEUSDT,ouvert,,1796488200,1796920623,1796488623,0.0166,0.01664,24.07,0.016596901157470288,13.9,31.69,,,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[413.005, 1279.55, 54.2745, 0.041933]",,,,,,,,,,,,,,,,,,,spot_krw,0.09308,upbit-STABLE-1796358281,,1796364000,
+upbit-STRK-1796627414,1796627414,upbit,STRK,hl,STRK,signal,,1796757600,1797189600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.26487,,,,
+upbit-STRK-1796627414-aster,1796627414,upbit,STRK,aster,STRKUSDT,signal,,1796757600,1797189600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.25785,upbit-STRK-1796627414,,,

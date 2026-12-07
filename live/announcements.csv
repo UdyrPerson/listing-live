@@ -68,3 +68,4 @@ ts,venue,market,ticker,n_tickers,head,source
 1796266802,bithumb,spot_krw,FIGHT,1,파이트(FIGHT) 원화 마켓 추가,bithumb_api
 1796358281,upbit,spot_krw,OUSD,2,Upbit将在韩元、BTC、USDT市场上线STABLE、OUSD和FDUSD,Odaily_News
 1796358281,upbit,spot_krw,STABLE,2,Upbit将在韩元、BTC、USDT市场上线STABLE、OUSD和FDUSD,Odaily_News
+1796627414,upbit,spot_krw,STRK,1,스타크넷(STRK) KRW 마켓 디지털 자산 추가,upbit_api
