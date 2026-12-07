@@ -1,0 +1,1 @@
+SORTIE FICTIVE (stoppe) aster:BLESSUSDT : short -4959 pb, couverture -1160 pb, total -6119 pb | test sequentiel (v1.1, pondere) : n 16, S +0.330, bornes [-1.20 ; +1.47] -> en cours
