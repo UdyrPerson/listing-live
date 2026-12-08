@@ -1,2 +1,0 @@
-ENTREE FICTIVE short aster:FHEUSDT a 0.022886866517692638 (spread 34.9 pb, glissement 1 k$ 18.81 pb, 5 k$ 31.31 pb)
-ENTREE ASTER ECARTEE FHEUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
