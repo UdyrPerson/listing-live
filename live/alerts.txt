@@ -1,3 +1,0 @@
-ENTREE FICTIVE short hl:STRK a 0.04850654150675847 (spread 2.1 pb, glissement 1 k$ 1.74 pb, 5 k$ 6.97 pb)
-ENTREE FICTIVE short aster:STRKUSDT (jumelle) a 0.04843576375901578 (spread 10.3 pb, glissement 1 k$ 16.33 pb, 5 k$ 18.92 pb)
-REPARTITION IMPOSSIBLE STRK (ZeroDivisionError) : pas d'ordre reel pour ce signal
