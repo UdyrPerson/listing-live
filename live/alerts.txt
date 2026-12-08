@@ -1,0 +1,2 @@
+SORTIE FICTIVE (clos) hl:MON : short +1022 pb, couverture -1098 pb, total -76 pb | test sequentiel (v1.1, pondere) : n 17, S +0.323, bornes [-1.20 ; +1.48] -> en cours
+SORTIE FICTIVE (clos) aster:MONUSDT : short +995 pb, couverture -1095 pb, total -100 pb | test sequentiel (v1.1, pondere) : n 17, S +0.323, bornes [-1.20 ; +1.48] -> en cours
