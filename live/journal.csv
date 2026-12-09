@@ -97,3 +97,4 @@ bithumb-FHE-1796632088,1796632088,bithumb,FHE,aster,FHEUSDT,ouvert,,1796762100,1
 upbit-CLEAR-1796797322,1796797322,upbit,CLEAR,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796927400,1797359400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-STRN-1796797316,1796797316,bithumb,STRN,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796927400,1797359400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-IOTX-1796816412,1796816412,upbit,IOTX,aster,IOTXUSDT,signal,,1796946600,1797378600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.27891,,,,
+upbit-IOTX-1796816400,1796816400,upbit,IOTX,aster,IOTXUSDT,ineligible,deja un signal ou une position sur ce coin,1796946300,1797378300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,

@@ -72,4 +72,4 @@ ts,venue,market,ticker,n_tickers,head,source
 1796632088,bithumb,spot_krw,FHE,1,마인드 네트워크(FHE) 원화 마켓 추가,bithumb_api
 1796797316,bithumb,spot_krw,STRN,1,새턴(STRN) 원화 마켓 추가,bithumb_api
 1796797322,upbit,spot_krw,CLEAR,1,nouveau marche CLEAR/KRW detecte sur upbit,upbit_markets
-1796816412,upbit,spot_krw,IOTX,1,【Upbit 将上线 IOTX 韩元和 USDT 交易对】,ForesightNews
+1796816400,upbit,spot_krw,IOTX,1,"아이오텍스(IOTX) KRW, USDT 마켓 디지털 자산 추가",upbit_api
