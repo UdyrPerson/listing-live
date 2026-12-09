@@ -1,0 +1,1 @@
+SORTIE FICTIVE (clos) aster:FIGHTUSDT : short -2554 pb, couverture -508 pb, total -3062 pb | test sequentiel (v1.1, pondere) : n 18, S +0.275, bornes [-1.19 ; +1.49] -> en cours
