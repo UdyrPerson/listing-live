@@ -1,2 +1,0 @@
-SORTIE FICTIVE (clos) hl:STABLE : short -25 pb, couverture +1163 pb, total +1138 pb | test sequentiel (v1.1, pondere) : n 19, S +0.354, bornes [-1.18 ; +1.49] -> en cours
-SORTIE FICTIVE (clos) aster:STABLEUSDT : short -76 pb, couverture +1162 pb, total +1086 pb | test sequentiel (v1.1, pondere) : n 19, S +0.354, bornes [-1.18 ; +1.49] -> en cours
