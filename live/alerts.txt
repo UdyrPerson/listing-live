@@ -1,0 +1,2 @@
+ENTREE FICTIVE short aster:IOTXUSDT a 0.0038959999980074885 (spread 12.8 pb, glissement 1 k$ 6.41 pb, 5 k$ 16.65 pb)
+ENTREE ASTER ECARTEE IOTXUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
