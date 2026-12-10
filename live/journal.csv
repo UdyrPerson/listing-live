@@ -98,3 +98,5 @@ upbit-CLEAR-1796797322,1796797322,upbit,CLEAR,,,ineligible,pas de perp sur Hyper
 bithumb-STRN-1796797316,1796797316,bithumb,STRN,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1796927400,1797359400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-IOTX-1796816412,1796816412,upbit,IOTX,aster,IOTXUSDT,signal,,1796946600,1797378600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.27891,,,,
 upbit-IOTX-1796816400,1796816400,upbit,IOTX,aster,IOTXUSDT,ineligible,deja un signal ou une position sur ce coin,1796946300,1797378300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
+robinhood-PONS-1796914948,1796914948,robinhood,PONS,hl,PONS,signal,,1797045000,1797477000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.12996,,,,
+robinhood-PONS-1796914948-aster,1796914948,robinhood,PONS,aster,PONSUSDT,signal,,1797045000,1797477000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.10648,robinhood-PONS-1796914948,,,
