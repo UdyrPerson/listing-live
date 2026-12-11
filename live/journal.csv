@@ -101,3 +101,5 @@ upbit-IOTX-1796816400,1796816400,upbit,IOTX,aster,IOTXUSDT,ineligible,deja un si
 robinhood-PONS-1796914948,1796914948,robinhood,PONS,hl,PONS,signal,,1797045000,1797477000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.12996,,,,
 robinhood-PONS-1796914948-aster,1796914948,robinhood,PONS,aster,PONSUSDT,signal,,1797045000,1797477000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,0.10648,robinhood-PONS-1796914948,,,
 bithumb-ACE_OLD-1796954823,1796954823,bithumb,ACE_OLD,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1797084900,1797516900,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
+bithumb-ACE-1796973723,1796973723,bithumb,ACE,hl,ACE,signal,,1797103800,1797535800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.04254,,,,
+bithumb-ACE-1796973723-aster,1796973723,bithumb,ACE,aster,ACEUSDT,signal,,1797103800,1797535800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.01429,bithumb-ACE-1796973723,,,
