@@ -1,0 +1,1 @@
+SORTIE FICTIVE (clos) aster:FHEUSDT : short +1445 pb, couverture -58 pb, total +1387 pb | test sequentiel (v1.1, pondere) : n 21, S +0.475, bornes [-1.16 ; +1.51] -> en cours
