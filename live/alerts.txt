@@ -1,0 +1,2 @@
+SORTIE FICTIVE (clos) hl:STRK : short +1956 pb, couverture -106 pb, total +1851 pb | test sequentiel (v1.1, pondere) : n 20, S +0.410, bornes [-1.17 ; +1.50] -> en cours
+SORTIE FICTIVE (clos) aster:STRKUSDT : short +1962 pb, couverture -106 pb, total +1857 pb | test sequentiel (v1.1, pondere) : n 20, S +0.410, bornes [-1.17 ; +1.50] -> en cours
