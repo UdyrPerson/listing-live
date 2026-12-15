@@ -78,3 +78,5 @@ ts,venue,market,ticker,n_tickers,head,source
 1796973723,bithumb,spot_krw,ACE,1,nouveau marche ACE/KRW detecte sur bithumb,bithumb_markets
 1797299471,bithumb,spot_krw,MEME,2,"밈코인(MEME), 퀀트(QNT) 원화 마켓 추가",bithumb_api
 1797299471,bithumb,spot_krw,QNT,2,"밈코인(MEME), 퀀트(QNT) 원화 마켓 추가",bithumb_api
+1797301502,upbit,spot_krw,BANK,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
+1797301502,upbit,spot_krw,ZEST,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
