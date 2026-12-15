@@ -80,3 +80,4 @@ ts,venue,market,ticker,n_tickers,head,source
 1797299471,bithumb,spot_krw,QNT,2,"밈코인(MEME), 퀀트(QNT) 원화 마켓 추가",bithumb_api
 1797301502,upbit,spot_krw,BANK,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
 1797301502,upbit,spot_krw,ZEST,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
+1797304923,upbit,spot_krw,BNB,1,nouveau marche BNB/KRW detecte sur upbit,upbit_markets

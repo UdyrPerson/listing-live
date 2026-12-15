@@ -107,3 +107,5 @@ bithumb-MEME-1797299471,1797299471,bithumb,MEME,hl,MEME,signal,,1797429600,17978
 bithumb-QNT-1797299471,1797299471,bithumb,QNT,aster,QNTUSDT,signal,,1797429600,1797861600,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05,,,,
 upbit-BANK-1797301502,1797301502,upbit,BANK,aster,BANKUSDT,signal,,1797431700,1797863700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05755,,,,
 upbit-ZEST-1797301502,1797301502,upbit,ZEST,aster,ZESTUSDT,signal,,1797431700,1797863700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05462,,,,
+upbit-BNB-1797304923,1797304923,upbit,BNB,hl,BNB,signal,,1797435000,1797867000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.02098,,,,
+upbit-BNB-1797304923-aster,1797304923,upbit,BNB,aster,BNBUSDT,signal,,1797435000,1797867000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.02095,upbit-BNB-1797304923,,,
