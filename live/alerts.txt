@@ -1,4 +1,0 @@
-ENTREE FICTIVE short hl:MEME a 0.000333 (spread 30.0 pb, glissement 1 k$ 14.99 pb, 5 k$ 14.99 pb)
-REPARTITION IMPOSSIBLE MEME (ZeroDivisionError) : pas d'ordre reel pour ce signal
-ENTREE FICTIVE short aster:QNTUSDT a 111.77 (spread 7.2 pb, glissement 1 k$ 3.58 pb, 5 k$ 3.95 pb)
-ENTREE ASTER ECARTEE QNTUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
