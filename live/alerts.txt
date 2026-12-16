@@ -1,1 +1,0 @@
-SORTIE FICTIVE (clos) aster:IOTXUSDT : short +739 pb, couverture -483 pb, total +256 pb | test sequentiel (v1.1, pondere) : n 22, S +0.482, bornes [-1.15 ; +1.52] -> en cours
