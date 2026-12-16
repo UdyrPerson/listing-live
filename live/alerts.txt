@@ -1,0 +1,2 @@
+SIGNAL ECARTE A L'ENTREE aster:BANKUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
+SIGNAL ECARTE A L'ENTREE aster:ZESTUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
