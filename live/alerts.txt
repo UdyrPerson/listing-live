@@ -1,0 +1,3 @@
+ANNONCE upbit AEON -> signal  [hors test : pas de perp Binance (suivi fictif seulement)] | entree prevue 2026-12-18 14:40 UTC sur aster:AEONUSDT
+ANNONCE upbit COOKIE -> ineligible pas de perp sur Hyperliquid ni sur Aster
+ANNONCE upbit NOT -> signal  | entree prevue 2026-12-18 14:40 UTC sur hl:NOT et aster:NOTUSDT

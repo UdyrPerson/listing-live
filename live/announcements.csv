@@ -81,3 +81,6 @@ ts,venue,market,ticker,n_tickers,head,source
 1797301502,upbit,spot_krw,BANK,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
 1797301502,upbit,spot_krw,ZEST,2,Upbit将上线BNB、BANK、ZEST,theblockbeats
 1797304923,upbit,spot_krw,BNB,1,nouveau marche BNB/KRW detecte sur upbit,upbit_markets
+1797474704,upbit,spot_krw,AEON,3,Upbit将上线NOT、AEON及COOKIE,Odaily_News
+1797474704,upbit,spot_krw,COOKIE,3,Upbit将上线NOT、AEON及COOKIE,Odaily_News
+1797474704,upbit,spot_krw,NOT,3,Upbit将上线NOT、AEON及COOKIE,Odaily_News
