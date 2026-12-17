@@ -1,0 +1,2 @@
+SORTIE FICTIVE (clos) hl:ACE : short +602 pb, couverture -4 pb, total +598 pb | test sequentiel (v1.1, pondere) : n 24, S +0.490, bornes [-1.14 ; +1.54] -> en cours
+SORTIE FICTIVE (clos) aster:ACEUSDT : short +610 pb, couverture -5 pb, total +606 pb | test sequentiel (v1.1, pondere) : n 24, S +0.490, bornes [-1.14 ; +1.54] -> en cours
