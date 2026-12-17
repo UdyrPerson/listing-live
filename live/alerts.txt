@@ -1,0 +1,3 @@
+ANNONCE bithumb GEN -> ineligible pas de perp sur Hyperliquid ni sur Aster
+SORTIE FICTIVE (clos) hl:PONS : short -394 pb, couverture -451 pb, total -844 pb | test sequentiel (v1.1, pondere) : n 23, S +0.430, bornes [-1.15 ; +1.53] -> en cours
+SORTIE FICTIVE (clos) aster:PONSUSDT : short -394 pb, couverture -451 pb, total -845 pb | test sequentiel (v1.1, pondere) : n 23, S +0.430, bornes [-1.15 ; +1.53] -> en cours
