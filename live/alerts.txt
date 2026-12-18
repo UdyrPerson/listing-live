@@ -1,4 +1,0 @@
-SIGNAL ECARTE A L'ENTREE aster:AEONUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-ENTREE FICTIVE short hl:NOT a 0.000283 (spread 35.3 pb, glissement 1 k$ 17.64 pb, 5 k$ 43.13 pb)
-ENTREE FICTIVE short aster:NOTUSDT (jumelle) a 0.00028239595464175335 (spread 14.1 pb, glissement 1 k$ 35.43 pb, 5 k$ 59.79 pb)
-REPARTITION IMPOSSIBLE NOT (ZeroDivisionError) : pas d'ordre reel pour ce signal
