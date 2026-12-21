@@ -1,0 +1,2 @@
+SORTIE FICTIVE (clos) hl:MEME : short -146 pb, couverture +742 pb, total +596 pb | test sequentiel (v1.1, pondere) : n 25, S +0.550, bornes [-1.13 ; +1.54] -> en cours
+SORTIE FICTIVE (clos) aster:QNTUSDT : short -500 pb, couverture +738 pb, total +238 pb | test sequentiel (v1.1, pondere) : n 26, S +0.573, bornes [-1.12 ; +1.55] -> en cours
