@@ -1,2 +1,0 @@
-SORTIE FICTIVE (clos) hl:BNB : short -473 pb, couverture +975 pb, total +502 pb | test sequentiel (v1.1, pondere) : n 27, S +0.624, bornes [-1.11 ; +1.56] -> en cours
-SORTIE FICTIVE (clos) aster:BNBUSDT : short -460 pb, couverture +975 pb, total +515 pb | test sequentiel (v1.1, pondere) : n 27, S +0.624, bornes [-1.11 ; +1.56] -> en cours
