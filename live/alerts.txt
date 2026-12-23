@@ -1,3 +1,0 @@
-ANNONCE upbit DIA -> ineligible pas de perp sur Hyperliquid ni sur Aster
-ANNONCE upbit DNA -> signal  [hors test : pas de perp Binance (suivi fictif seulement)] | entree prevue 2026-12-24 19:00 UTC sur aster:DNAUSDT
-ANNONCE upbit GEN -> ineligible pas de perp sur Hyperliquid ni sur Aster
