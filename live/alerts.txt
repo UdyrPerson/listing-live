@@ -1,2 +1,0 @@
-SORTIE FICTIVE (clos) hl:NOT : short +132 pb, couverture +355 pb, total +488 pb | test sequentiel (v1.1, pondere) : n 28, S +0.636, bornes [-1.11 ; +1.57] -> en cours
-SORTIE FICTIVE (clos) aster:NOTUSDT : short +358 pb, couverture +354 pb, total +713 pb | test sequentiel (v1.1, pondere) : n 28, S +0.636, bornes [-1.11 ; +1.57] -> en cours
