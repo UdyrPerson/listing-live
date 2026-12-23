@@ -87,3 +87,6 @@ ts,venue,market,ticker,n_tickers,head,source
 1797477352,bithumb,spot_krw,GEN,1,젠레이어(GEN) 원화 마켓 추가,bithumb_api
 1797520262,robinhood,spot,CRO,1,Robinhood上线CRO现货交易,theblockbeats
 1797575823,bithumb,spot_krw,CLEAR,1,nouveau marche CLEAR/KRW detecte sur bithumb,bithumb_markets
+1798008722,upbit,spot_krw,DIA,3,Upbit将上线DIA、GEN、DNA代币的韩元、BTC、USDT交易对,theblockbeats
+1798008722,upbit,spot_krw,DNA,3,Upbit将上线DIA、GEN、DNA代币的韩元、BTC、USDT交易对,theblockbeats
+1798008722,upbit,spot_krw,GEN,3,Upbit将上线DIA、GEN、DNA代币的韩元、BTC、USDT交易对,theblockbeats
