@@ -120,3 +120,5 @@ upbit-DIA-1798008722,1798008722,upbit,DIA,,,ineligible,pas de perp sur Hyperliqu
 upbit-DNA-1798008722,1798008722,upbit,DNA,aster,DNAUSDT,signal,,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.06925,,hors test : pas de perp Binance (suivi fictif seulement),,
 upbit-GEN-1798008722,1798008722,upbit,GEN,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-DGAI-1798012606,1798012606,bithumb,DGAI,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798142700,1798574700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
+bithumb-NOT-1798076256,1798076256,bithumb,NOT,hl,NOT,signal,,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05786,,,,
+bithumb-NOT-1798076256-aster,1798076256,bithumb,NOT,aster,NOTUSDT,signal,,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.04057,bithumb-NOT-1798076256,,,
