@@ -117,7 +117,7 @@ bithumb-GEN-1797477352,1797477352,bithumb,GEN,,,ineligible,pas de perp sur Hyper
 robinhood-CRO-1797520262,1797520262,robinhood,CRO,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1797650400,1798082400,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot,,,,,
 bithumb-CLEAR-1797575823,1797575823,bithumb,CLEAR,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1797705900,1798137900,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 upbit-DIA-1798008722,1798008722,upbit,DIA,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
-upbit-DNA-1798008722,1798008722,upbit,DNA,aster,DNAUSDT,signal,,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.06925,,hors test : pas de perp Binance (suivi fictif seulement),,
+upbit-DNA-1798008722,1798008722,upbit,DNA,aster,DNAUSDT,ineligible,non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee),1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.06925,,hors test : pas de perp Binance (suivi fictif seulement),,
 upbit-GEN-1798008722,1798008722,upbit,GEN,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-DGAI-1798012606,1798012606,bithumb,DGAI,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798142700,1798574700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-NOT-1798076256,1798076256,bithumb,NOT,hl,NOT,signal,,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05786,,,,
