@@ -1,1 +1,0 @@
-SIGNAL ECARTE A L'ENTREE aster:DNAUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
