@@ -120,6 +120,6 @@ upbit-DIA-1798008722,1798008722,upbit,DIA,,,ineligible,pas de perp sur Hyperliqu
 upbit-DNA-1798008722,1798008722,upbit,DNA,aster,DNAUSDT,ineligible,non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee),1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.06925,,hors test : pas de perp Binance (suivi fictif seulement),,
 upbit-GEN-1798008722,1798008722,upbit,GEN,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798138800,1798570800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
 bithumb-DGAI-1798012606,1798012606,bithumb,DGAI,,,ineligible,pas de perp sur Hyperliquid ni sur Aster,1798142700,1798574700,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
-bithumb-NOT-1798076256,1798076256,bithumb,NOT,hl,NOT,signal,,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.05786,,,,
-bithumb-NOT-1798076256-aster,1798076256,bithumb,NOT,aster,NOTUSDT,signal,,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,0.04057,bithumb-NOT-1798076256,,,
+bithumb-NOT-1798076256,1798076256,bithumb,NOT,hl,NOT,ouvert,,1798206300,1798638723,1798206723,0.000288,0.000289,34.66,0.000288,17.33,17.33,-0.0001351163,0.12,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[468.365, 1588.55, 61.6125, 0.05046]",,,,,,,,,,,,,,,,,,,spot_krw,0.05786,,,1798081200,
+bithumb-NOT-1798076256-aster,1798076256,bithumb,NOT,aster,NOTUSDT,ouvert,,1798206300,1798638723,1798206723,0.0002884,0.0002895,38.07,0.0002884,19.03,21.36,,,"[""BNB"", ""ETH"", ""SOL"", ""DOGE""]","[468.365, 1588.55, 61.6125, 0.05046]",,,,,,,,,,,,,,,,,,,spot_krw,0.04057,bithumb-NOT-1798076256,,1798081200,
 bithumb-NOT-1798076241,1798076241,bithumb,NOT,hl,NOT,ineligible,deja un signal ou une position sur ce coin,1798206300,1798638300,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,spot_krw,,,,,
