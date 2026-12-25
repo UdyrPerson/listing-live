@@ -1,3 +1,0 @@
-ENTREE FICTIVE short hl:NOT a 0.000288 (spread 34.7 pb, glissement 1 k$ 17.33 pb, 5 k$ 17.33 pb)
-ENTREE FICTIVE short aster:NOTUSDT (jumelle) a 0.0002884 (spread 38.1 pb, glissement 1 k$ 19.03 pb, 5 k$ 21.36 pb)
-REPARTITION IMPOSSIBLE NOT (ZeroDivisionError) : pas d'ordre reel pour ce signal
