@@ -1,2 +1,0 @@
-ENTREE FICTIVE short aster:ICNTUSDT a 0.3103439375182209 (spread 16.1 pb, glissement 1 k$ 9.85 pb, 5 k$ 30.76 pb)
-ENTREE ASTER ECARTEE ICNTUSDT : cible 0 $ : part nulle ou sous l'ordre minimum sur ce compte (plafonds atteints), pas d'ordre
