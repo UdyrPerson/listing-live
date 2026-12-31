@@ -94,3 +94,6 @@ ts,venue,market,ticker,n_tickers,head,source
 1798076241,bithumb,spot_krw,NOT,1,낫코인(NOT) 원화 마켓 추가,bithumb_api
 1798519969,upbit,spot_krw,ICNT,1,임파서블클라우드네트워크(ICNT) KRW 마켓 디지털 자산 추가,upbit_api
 1798522257,bithumb,spot_krw,DIA,1,디아(DIA) 원화 마켓 추가,bithumb_api
+1798691402,upbit,spot_krw,POPCAT,3,Upbit将上线USDGO、POPCAT、TURBO代币的韩元、BTC、USDT交易对,theblockbeats
+1798691402,upbit,spot_krw,TURBO,3,Upbit将上线USDGO、POPCAT、TURBO代币的韩元、BTC、USDT交易对,theblockbeats
+1798691402,upbit,spot_krw,USDGO,3,Upbit将上线USDGO、POPCAT、TURBO代币的韩元、BTC、USDT交易对,theblockbeats
