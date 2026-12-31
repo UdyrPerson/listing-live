@@ -1,3 +1,0 @@
-ANNONCE upbit POPCAT -> signal  | entree prevue 2027-01-01 16:40 UTC sur hl:POPCAT
-ANNONCE upbit TURBO -> signal  | entree prevue 2027-01-01 16:40 UTC sur hl:TURBO et aster:TURBOUSDT
-ANNONCE upbit USDGO -> ineligible pas de perp sur Hyperliquid ni sur Aster
