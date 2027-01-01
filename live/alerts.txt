@@ -1,3 +1,0 @@
-SIGNAL ECARTE A L'ENTREE hl:POPCAT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE hl:TURBO : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
-SIGNAL ECARTE A L'ENTREE aster:TURBOUSDT : non-evenement : marche KRW non ouvert a l'entree (annonce non confirmee)
